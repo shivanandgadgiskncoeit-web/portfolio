@@ -5,6 +5,7 @@ import heroImg from './assets/hero.png'
 import './App.css'
 import { Box, Typography } from "@mui/material";
 import ProfileCard from './components/ProfileCard'
+import AboutCard from './components/AboutCard'
 import EducationCard from './components/EducationCard'
 import JourneyCard from './components/JourneyCard'
 import SkillsCard from './components/SkillsCard'
@@ -18,6 +19,7 @@ function App() {
       <JourneyCard/>
       <SkillsCard/>
       <ProjectCard/>
+      <AboutCard />
     </Box>
   );
 }

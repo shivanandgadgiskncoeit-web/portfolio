@@ -15,8 +15,8 @@ const PROJECTS = [
     dateRange: "7 July 2026 – Current",
     images: ["/image4.png", "/image5.png", "/image6.png"],
     description:
-      "A multi-tenant SaaS CRM built for childcare organizations to manage the full family lifecycle — from lead capture and enrollment through billing, communications, staffing, and reporting. Each client (childcare provider) runs on an isolated MySQL database, resolved at runtime, so no cross-tenant data mixing. Handles children's/family PII and payment data (not a healthcare/HIPAA system — no clinical records).",
-    skills: ["React", "JavaScript", "Node.js", "MySQL"],
+      "A multi-tenant SaaS CRM built for childcare organizations to manage the full family lifecycle — from lead capture and enrollment through billing, communications, staffing, and reporting. Each client runs on an isolated MySQL database, resolved at runtime, so no cross-tenant data mixing. Handles children's/family PII and payment data.",
+    skills: ["Node.js", "React", "TypeScript", "JavaScript", "MySQL", "AWS [Lambda, S3 Bucket]"],
   },
 ];
 
